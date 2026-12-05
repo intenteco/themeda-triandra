@@ -2,3 +2,5 @@
 .synth/inbox/
 *.tmp
 __pycache__/
+*.pyc
+target/
