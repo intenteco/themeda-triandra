@@ -13,5 +13,8 @@
       "flora_funga"
     ],
     "reported_status": "incomplete"
-  }
+  },
+  "enforcement_mode": "advisory",
+  "human_review_status": "unreviewed_publish_as_is",
+  "promoted_by_did": null
 }
