@@ -9,7 +9,7 @@
 @prefix member: <urn:qualia:member:themeda-triandra:> .
 
 qualia:themeda_triandra a dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:themeda_triandra> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:themeda_triandra> ;
     dct:title "Themeda triandra Forssk. (Kangaroo Grass) Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/intenteco> ;
     dct:license <https://spdx.org/licenses/CC-BY-4.0.html> ;

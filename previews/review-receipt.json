@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 225968,
-    "path": "\\\\?\\C:\\github\\eco-intent\\themeda-triandra\\dist\\themeda-triandra.10d",
+    "path": "\\/?/<workspace>/eco-intent\\themeda-triandra/dist\\themeda-triandra.10d",
     "sha256": "791ab64e45e4915d8e3c6681aa24d504e57626e7a5252da5878387c0a318a6d8"
   },
   "textures": {
