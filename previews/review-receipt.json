@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 609152,
-    "path": "\\\\?\\C:\\github\\eco-intent\\themeda-triandra\\dist\\themeda-triandra-pbr.10d",
+    "path": "themeda-triandra/dist/themeda-triandra-pbr.10d",
     "sha256": "e34a112a9f63dd348a548432873edd21bf4fdcde06a2455b06f2145203da8334"
   },
   "textures": {
     "asset_key": "outputs/themeda-triandra-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\themeda-triandra\\dist\\themeda-triandra.hmc",
+    "hmc_path": "themeda-triandra/dist/themeda-triandra.hmc",
     "hmc_sha256": "2f464d5fd8bf1ad80c19d67c98d1c15ae121c47c8119813096647f5423b8b5a1",
     "requested": 0,
     "resident": 0
